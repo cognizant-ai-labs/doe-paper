@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Runtime output
+logs/
+*.db
+.pytest_cache/
+.DS_Store
+
+# Networks written by the agent network designer
+registries/generated/*
+!registries/generated/manifest.hocon
